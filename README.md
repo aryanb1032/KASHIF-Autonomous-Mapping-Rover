@@ -4,6 +4,8 @@ An autonomous indoor mapping rover using ROS 2 Jazzy, SLAM Toolbox and Nav2. A R
 
 **Status:** software compiled and tested in Gazebo; physical calibration and commissioning pending.
 
+**SLAM implementation:** 2D LiDAR pose-graph SLAM using **SLAM Toolbox, online asynchronous mapping**, with Ceres optimization. See [SLAM study notes and operating instructions](docs/SLAM.md) for how it works, alternatives, trade-offs, standalone launch and map saving. The original full-stack test records predate this standalone launch addition; see that page for current validation limits.
+
 ```mermaid
 flowchart LR
   L[RPLIDAR] --> S[SLAM Toolbox]
