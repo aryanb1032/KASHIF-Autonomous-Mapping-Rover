@@ -17,8 +17,12 @@ sllidar_node:
     angle_compensate: true
 slam_toolbox:
   ros__parameters:
+    # Shared by rover.launch.py, sim.launch.py and standalone slam.launch.py.
+    # Full bringup overrides use_sim_time for Gazebo.
     use_sim_time: false
     mode: mapping
+    do_loop_closing: true
+    use_map_saver: true
     map_frame: map
     odom_frame: odom
     base_frame: base_link
